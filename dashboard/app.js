@@ -15,7 +15,7 @@ document.addEventListener('DOMContentLoaded', loadData);
 
 async function loadData() {
     try {
-        const response = await fetch('../game_ratings_preprocessed_final.csv');
+        const response = await fetch('./data.csv');
         const csvText = await response.text();
         allData = parseCSV(csvText);
         filteredData = [...allData];
